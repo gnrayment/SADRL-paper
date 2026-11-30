@@ -42,7 +42,7 @@ pip install -r requirements.txt               # TA-Lib needs its C library insta
 
 ## Data
 
-Raw tick data (bid and ask quotes) were obtained from [TrueFX](https://www.truefx.com/truefx-historical-downloads/) and are not redistributed here. The periods used are 1 January 2022 to 31 December 2022 for the seven USD pairs and 1 May 2022 to 30 April 2023 for the seven non-USD pairs. Older files may no longer be available from TrueFX; the authors can share the data on reasonable request, subject to TrueFX's terms of use.
+Raw tick data (bid and ask quotes) were obtained from [TrueFX](https://www.truefx.com/truefx-historical-downloads/) and are not redistributed here. The periods used are 1 January 2022 to 31 December 2022 for the seven USD pairs and 1 May 2022 to 30 April 2023 for the seven non-USD pairs. TrueFX's terms of use do not permit the authors to redistribute the raw data, so it must be obtained from TrueFX (Integral Development Corp.) directly. Older files may no longer be listed in the TrueFX download catalogue; requests for them should be made to TrueFX. The authors are happy to answer questions about the data preparation pipeline.
 
 Place one parquet file per pair in `data/raw/<PAIR>.parquet` with columns `Timestamp`, `Bid`, `Ask` (and optionally `Midprice`), in the order provided by TrueFX. Paths can be changed in `config.py` or with environment variables (`SADRL_RAW_TICK_DIR`, `SADRL_DATA_DIR`, `SADRL_MODELS_DIR`, `SADRL_RESULTS_DIR`, ...).
 
